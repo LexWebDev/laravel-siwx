@@ -6,6 +6,15 @@ All notable changes to this package are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.5.1] - 2026-12-27
+
+No code changes.
+
+### Documentation
+
+- AppKit 2.0 signs `solana:mainnet` in its default Solana messages. The README explains what to change
+  in `SIWX_ALLOWED_CHAINS` before upgrading. The parser accepts the new messages as they are.
+
 ## [0.5.0] - 2026-10-30
 
 ### Changed
@@ -185,7 +194,8 @@ One path could not be exercised: no available wallet honoured `wc_sessionAuthent
 messages and their `Resources` section are covered by a constructed vector rather than a captured
 one. The parser skips that section by construction.
 
-[Unreleased]: https://github.com/LexWebDev/laravel-siwx/compare/v0.5.0...HEAD
+[Unreleased]: https://github.com/LexWebDev/laravel-siwx/compare/v0.5.1...HEAD
+[0.5.1]: https://github.com/LexWebDev/laravel-siwx/compare/v0.5.0...v0.5.1
 [0.5.0]: https://github.com/LexWebDev/laravel-siwx/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/LexWebDev/laravel-siwx/compare/v0.3.2...v0.4.0
 [0.3.2]: https://github.com/LexWebDev/laravel-siwx/compare/v0.3.1...v0.3.2

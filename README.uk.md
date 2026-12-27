@@ -241,6 +241,12 @@ const signedChainId = chainId === 'solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp' ? 's
 може бути будь-яка з них. Якщо ваша логіка залежить від мережі, порівнюйте з обома, а щоб приймати
 обидві, вкажіть обидві в `SIWX_ALLOWED_CHAINS`.
 
+AppKit 2.0 робить це сам у своїх стандартних повідомленнях SIWX і додає для Solana statement, але
+власний `createMessage` і далі отримує genesis-хеш, тож рядок вище йому потрібен. Якщо ви
+користуєтеся стандартними повідомленнями, а в `SIWX_ALLOWED_CHAINS` є лише genesis-хеш, додайте
+`solana:mainnet` до оновлення AppKit, інакше кожен вхід через Solana буде відхилено з кодом
+`siwx_unsupported_chain`.
+
 ### One-Click Auth спрацьовує лише в застосунку з одним простором імен
 
 AppKit пробує One-Click Auth (`wc_sessionAuthenticate`, який повертає CACAO і повідомлення, зібране
